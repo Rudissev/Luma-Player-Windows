@@ -1,10 +1,26 @@
-# Luma Player — Windows Edition
+<div align="center">
 
-**Rudissev Studio 2026 · Public Beta**
+# Luma Player
 
-Proposed public version: **1.0.0-beta.1** · Current binary and release tag: **1.17.1.1** · Windows x64
+### Windows Edition
 
-[Download Beta](../../releases/tag/v1.17.1.1) · [Report a bug](../../issues) · [Feedback](../../discussions)
+**Your media. One player.**
+
+Видео · Музыка · Интернет-телевидение
+
+![Beta](https://img.shields.io/badge/Windows-Public%20Beta-555555?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-x64-555555?style=flat-square)
+![LibVLC](https://img.shields.io/badge/LibVLC-3.0.24-555555?style=flat-square)
+
+[**↓ Download for Windows**](../../releases/tag/v1.17.1.1)
+
+[Release notes](../../releases) · [Report a bug](../../issues) · [Community](../../discussions)
+
+*Public version scheme: 1.0.0-beta.1 · Binary build: 1.17.1.1*
+
+</div>
+
+---
 
 ## About
 Luma Player is a portable multimedia player powered by LibVLC 3.0.24, designed for local media, network streams and IPTV.
@@ -25,8 +41,10 @@ Luma Player is a portable multimedia player powered by LibVLC 3.0.24, designed f
 ## Beta limitations
 Download integrity and process startup have been checked. Playback, IPTV, compressed EPG and hardware decoding still require broader testing. The executable is unsigned. Third-party license compliance review is ongoing; GPL and LGPL texts are included but this does not establish full compliance.
 
-## Feedback
+## Feedback & community
 Use Issues for reproducible bugs and Discussions for suggestions. Include Windows version, steps to reproduce and expected/actual behaviour. Remove private URLs, credentials and personal information from logs.
+
+---
 
 ## Русский
 Luma Player — портативный мультимедийный проигрыватель для Windows x64 на базе LibVLC 3.0.24.
@@ -51,3 +69,4 @@ Luma Player — портативный мультимедийный проигр
 Windows and macOS editions are maintained separately.
 
 **Rudissev Studio © 2026**
+
