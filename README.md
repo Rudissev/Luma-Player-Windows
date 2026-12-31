@@ -1,44 +1,53 @@
-﻿<div align="center">
+# Luma Player — Windows Edition
 
-# Luma Player
+**Rudissev Studio 2026 · Public Beta**
 
-### Windows Edition
+Proposed public version: **1.0.0-beta.1** · Current binary and release tag: **1.17.1.1** · Windows x64
 
-**A modern multimedia player.**
+[Download Beta](../../releases/tag/v1.17.1.1) · [Report a bug](../../issues) · [Feedback](../../discussions)
 
-![Version](https://img.shields.io/badge/version-1.17.1.1-blue)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-black)
-![Status](https://img.shields.io/badge/status-Private%20Testing-orange)
-
-</div>
-
----
+## About
+Luma Player is a portable multimedia player powered by LibVLC 3.0.24, designed for local media, network streams and IPTV.
 
 ## Features
-
-- Multimedia playback powered by LibVLC
-- IPTV playlists
-- XMLTV electronic program guide
-- Compressed EPG support
-- Network media playback
-- Portable Windows application
-
-## Downloads
-
-[Private releases](../../releases)
+- Local video and audio playback using LibVLC. Common formats include MP4, MKV, AVI, MOV and WebM; compatibility depends on codecs and media.
+- Network media playback.
+- IPTV playlists (M3U/M3U8).
+- XMLTV electronic programme guide (EPG), including compressed EPG input.
+- Portable ZIP distribution; extract all files before launching LumaPlayer.exe.
+- Hardware decoding capabilities through the bundled VLC engine, subject to hardware and application settings.
 
 ## Installation
-
-1. Download the ZIP archive.
-2. Extract all files.
+1. Download the ZIP from Releases.
+2. Extract the entire archive into a folder.
 3. Launch LumaPlayer.exe.
 
-## Development
+## Beta limitations
+Download integrity and process startup have been checked. Playback, IPTV, compressed EPG and hardware decoding still require broader testing. The executable is unsigned. Third-party license compliance review is ongoing; GPL and LGPL texts are included but this does not establish full compliance.
 
-This repository is private and intended for internal testing.
+## Feedback
+Use Issues for reproducible bugs and Discussions for suggestions. Include Windows version, steps to reproduce and expected/actual behaviour. Remove private URLs, credentials and personal information from logs.
+
+## Русский
+Luma Player — портативный мультимедийный проигрыватель для Windows x64 на базе LibVLC 3.0.24.
+
+### Возможности
+- Воспроизведение локального видео и аудио, включая распространённые форматы MP4, MKV, AVI, MOV и WebM (совместимость зависит от кодеков).
+- Воспроизведение сетевых потоков.
+- IPTV и плейлисты M3U/M3U8.
+- Электронная программа передач XMLTV, включая сжатые источники EPG.
+- Возможности аппаратного декодирования движка VLC на совместимом оборудовании.
+- Портативный запуск без установки самого плеера.
+
+### Установка
+Скачайте архив в Releases, полностью распакуйте его и запустите LumaPlayer.exe.
+
+### Статус
+Первая публичная Beta. Проверены контрольная сумма и запуск процесса; воспроизведение, IPTV и EPG требуют дополнительного тестирования. EXE не подписан. Проверка лицензионных обязательств сторонних компонентов продолжается.
+
+### Обратная связь
+Сообщайте об ошибках в Issues, оставляйте предложения в Discussions. Не публикуйте личные данные, пароли и приватные ссылки.
 
 Windows and macOS editions are maintained separately.
 
----
-
-**Rudissev Studio 2026**
+**Rudissev Studio © 2026**
