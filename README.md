@@ -5,28 +5,28 @@
 
 **Your media. One player.**
 
-Windows x64 В· Public Beta 1.0.0-beta.1 В· LibVLC 3.0.24
+Windows x64 · Public Beta 1.0.0-beta.1 · LibVLC 3.0.24
 
-[Downloads / РЎРєР°С‡Р°С‚СЊ](https://github.com/Rudissev/Luma-Player-Windows/releases/tag/v1.17.1.1) В· [macOS Edition](https://github.com/Rudissev/rudissev-studio) В· [Report a bug](https://github.com/Rudissev/Luma-Player-Windows/issues)
+[Downloads / Скачать](https://github.com/Rudissev/Luma-Player-Windows/releases/tag/v1.17.1.1) · [macOS Edition](https://github.com/Rudissev/rudissev-studio) · [Report a bug](https://github.com/Rudissev/Luma-Player-Windows/issues)
 </div>
 
-## About / Рћ РїСЂРёР»РѕР¶РµРЅРёРё
+## About / О приложении
 A portable multimedia and IPTV player powered by LibVLC.
 
-РџРѕСЂС‚Р°С‚РёРІРЅС‹Р№ РјСѓР»СЊС‚РёРјРµРґРёР№РЅС‹Р№ Рё IPTV-РїР»РµРµСЂ РґР»СЏ Windows.
+Портативный мультимедийный и IPTV-плеер для Windows.
 
-## Features / Р’РѕР·РјРѕР¶РЅРѕСЃС‚Рё
-- Local video and audio / Р›РѕРєР°Р»СЊРЅРѕРµ РІРёРґРµРѕ Рё Р°СѓРґРёРѕ
+## Features / Возможности
+- Local video and audio / Локальное видео и аудио
 - MP4, MKV, AVI, MOV, WebM (codec-dependent)
-- Network streams / РЎРµС‚РµРІС‹Рµ РїРѕС‚РѕРєРё
-- IPTV playback / РРЅС‚РµСЂРЅРµС‚-С‚РµР»РµРІРёРґРµРЅРёРµ
+- Network streams / Сетевые потоки
+- IPTV playback / Интернет-телевидение
 
-## Installation / РЈСЃС‚Р°РЅРѕРІРєР°
+## Installation / Установка
 Open the release page, download the Windows archive if available, extract it and launch the player. This is beta software; compatibility may vary.
 
-РћС‚РєСЂРѕР№С‚Рµ СЃС‚СЂР°РЅРёС†Сѓ СЂРµР»РёР·Р°, СЃРєР°С‡Р°Р№С‚Рµ Р°СЂС…РёРІ Windows РїСЂРё РµРіРѕ РЅР°Р»РёС‡РёРё, СЂР°СЃРїР°РєСѓР№С‚Рµ Рё Р·Р°РїСѓСЃС‚РёС‚Рµ РїР»РµРµСЂ. Р­С‚Рѕ С‚РµСЃС‚РѕРІР°СЏ РІРµСЂСЃРёСЏ.
+Откройте страницу релиза, скачайте архив Windows при его наличии, распакуйте и запустите плеер. Это тестовая версия.
 
 [Changelog](CHANGELOG.md)
 
 ---
-В© 2026 Rudissev Studio
+© 2026 Rudissev Studio
